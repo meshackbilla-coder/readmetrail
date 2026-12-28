@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "readmetrail"
+version = "0.1.0"
+description = "Check Markdown paths against the Git index without contacting websites."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "meshackbilla-coder"}]
+dependencies = ["markdown-it-py>=3,<5"]
+
+[project.scripts]
+readmetrail = "readmetrail.__main__:main"
+
+[project.urls]
+Repository = "https://github.com/meshackbilla-coder/readmetrail"
+Issues = "https://github.com/meshackbilla-coder/readmetrail/issues"
+
+[tool.setuptools]
+packages = ["readmetrail"]

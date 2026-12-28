@@ -1,0 +1,7 @@
+- id: readmetrail
+  name: Check staged Markdown paths
+  entry: readmetrail
+  language: python
+  pass_filenames: false
+  always_run: true
+  description: Check all indexed Markdown so deleted or renamed assets are caught too.
